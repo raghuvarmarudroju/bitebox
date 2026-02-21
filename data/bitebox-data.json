@@ -1,0 +1,60 @@
+{
+  "plans": [
+    {
+      "id": "big_bitebox",
+      "title": "Big BiteBox",
+      "size": "2500ml",
+      "image": "img/posts_img/1.jpg",
+      "category": "STANDARD PLAN",
+      "pickLimits": {
+        "veggies": 2,
+        "fruits": 4,
+        "dryfruits": 2
+      },
+      "items": {
+        "veggies": ["Kheera", "Carrot", "Beetroot"],
+        "fruits": ["Apple", "Guava", "Pineapple", "Watermelon", "Orange", "Grapes"],
+        "dryfruits": ["Cashew", "Almond", "Walnut", "Pista", "Anjeera"]
+      }
+    },
+
+    {
+      "id": "small_bitebox",
+      "title": "Small BiteBox",
+      "size": "1500ml",
+      "image": "img/posts_img/2.jpg",
+      "category": "STANDARD PLAN",
+      "pickLimits": {
+        "veggies": 2,
+        "fruits": 4,
+        "dryfruits": 2
+      },
+      "items": {
+        "veggies": ["Kheera", "Carrot", "Beetroot"],
+        "fruits": ["Apple", "Guava", "Pineapple", "Watermelon", "Orange", "Grapes"],
+        "dryfruits": ["Cashew", "Almond", "Walnut", "Pista", "Anjeera"]
+      }
+    },
+
+    {
+      "id": "premium_big_bitebox",
+      "title": "Premium Big BiteBox",
+      "size": "2500ml",
+      "image": "img/posts_img/3.jpg",
+      "category": "PREMIUM PLAN",
+      "pickLimits": {
+        "veggies": 2,
+        "fruits": 4,
+        "dryfruits": 2
+      },
+      "items": {
+        "veggies": ["Kheera", "Carrot", "Beetroot"],
+        "fruits": [
+          "Dragon Fruit", "Kiwi", "Pomegranate", "Apple", "Guava",
+          "Pineapple", "Watermelon", "Muskmelon", "Papaya", "Orange", "Grapes"
+        ],
+        "dryfruits": ["Cashew", "Almond", "Walnut", "Pista", "Anjeera"]
+      }
+    }
+  ]
+}
